@@ -63,20 +63,33 @@ I'm looking forward to learning and working together with you guys!
 
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:ffffff,50:30363d,100:0d1117&height=4&section=footer" width="100%" alt="divider" /></p>
 
-<p align="center"><img src="assets/head-activity.svg?v=5" width="900" alt="activity" /></p>
 
+<!-- GitHub Activity -->
 <p align="center">
-  <img height="170" alt="GitHub stats" src="https://github-readme-stats.shion.dev/api?username=jschtwntyfour&hide_border=true&include_all_commits=true&count_private=false&bg_color=0d1117&title_color=FFFFFF&text_color=c9d1d9&icon_color=FFFFFF" />
-  <img height="170" alt="Top languages" src="https://github-readme-stats.shion.dev/api/top-langs/?username=jschtwntyfour&layout=compact&hide_border=true&bg_color=0d1117&title_color=FFFFFF&text_color=c9d1d9" />
-</p>
-<p align="center">
-  <img alt="Streak stats" src="https://streak-stats.demolab.com/?user=jschtwntyfour&hide_border=true&background=0d1117&ring=FFFFFF&fire=FFFFFF&currStreakNum=c9d1d9&sideNums=c9d1d9&currStreakLabel=FFFFFF&sideLabels=c9d1d9&dates=8b949e" />
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:30363d,100:ffffff&height=90&section=footer" width="100%" alt="footer" />
+  <img
+    src="https://raw.githubusercontent.com/jschtwntyfour/jschtwntyfour/main/assets/head-activity.svg"
+    width="900"
+    alt="GitHub Activity"
+  />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=jschtwntyfour&color=30363d&style=for-the-badge&label=PROFILE+VIEWS" alt="profile views"/>
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=jschtwntyfour&show_icons=true&hide_border=true&include_all_commits=true&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9&icon_color=ffffff"
+    height="170"
+    alt="GitHub Stats"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=jschtwntyfour&layout=compact&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9"
+    height="170"
+    alt="Top Languages"
+  />
 </p>
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com/?user=jschtwntyfour&hide_border=true&background=0d1117&ring=ffffff&fire=ffffff&currStreakNum=c9d1d9&sideNums=c9d1d9&currStreakLabel=ffffff&sideLabels=c9d1d9&dates=8b949e"
+    alt="GitHub Streak"
+  />
+</p>
+
